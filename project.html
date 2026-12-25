@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>AI Portfolio | Hemant Dwivedy</title>
+
+<style>
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f6fa;
+        color: #182b45;
+    }
+
+    header {
+        background: #10233f;
+        color: white;
+        padding: 45px 25px;
+        text-align: center;
+    }
+
+    main {
+        max-width: 1500px;
+        margin: auto;
+        padding: 25px;
+    }
+
+    .tabs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 25px 0;
+    }
+
+    button {
+        padding: 14px 24px;
+        border: 1px solid #245b9e;
+        border-radius: 7px;
+        background: white;
+        color: #245b9e;
+        font-size: 15px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    button.active {
+        background: #245b9e;
+        color: white;
+    }
+
+    .application {
+        padding: 20px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px #0000000d;
+    }
+
+    iframe {
+        width: 100%;
+        height: 900px;
+        border: none;
+        border-radius: 8px;
+    }
+
+    .link {
+        display: inline-block;
+        padding: 11px 18px;
+        margin: 5px 8px 15px 0;
+        color: white;
+        background: #245b9e;
+        text-decoration: none;
+        border-radius: 6px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        color: #64748b;
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <h1>Hemant Dwivedy</h1>
+
+    <h2>AI & Analytics Portfolio</h2>
+
+    <p>MBA | PMP | PSM</p>
+
+    <p>AI Strategy | Predictive Analytics |
+       Business Transformation</p>
+
+    <a href="index.html" style="color:white">
+        Home
+    </a>
+
+</header>
+
+<main>
+
+    <h1>RevenueIQ</h1>
+
+    <h3>
+        AI-Powered Sales & Revenue Intelligence
+    </h3>
+
+    <p>
+        An integrated analytics platform combining
+        business intelligence and machine learning
+        to support sales conversion, customer
+        prioritization and revenue optimization.
+    </p>
+
+    <div class="tabs">
+
+        <button class="active" onclick="loadApp(0)">
+            Executive Dashboard
+        </button>
+
+        <button onclick="loadApp(1)">
+            AI Predictive Lead Scoring
+        </button>
+
+    </div>
+
+    <div class="application">
+
+        <h2 id="appTitle"></h2>
+
+        <p id="appDescription"></p>
+
+        <a id="launchLink"
+           class="link"
+           target="_blank"
+           rel="noopener noreferrer">
+            Open Full Application
+        </a>
+
+        <a class="link"
+           href="https://github.com/HDwivedy/revenue-iq"
+           target="_blank"
+           rel="noopener noreferrer">
+            View Source Code
+        </a>
+
+        <iframe id="appFrame"
+                title="RevenueIQ Application">
+        </iframe>
+
+    </div>
+
+</main>
+
+<footer>
+
+    Hemant Dwivedy |
+    Toronto, Canada |
+    AI & Analytics Portfolio
+
+</footer>
+
+<script>
+
+const apps = [
+
+    {
+        title: "Executive Sales Dashboard",
+
+        description:
+            "Interactive analysis of sales conversion, " +
+            "revenue trends, lead source performance, " +
+            "and customer acquisition efficiency.",
+
+        url:
+            "https://revenue-iq.streamlit.app/"
+    },
+
+    {
+        title: "AI Predictive Lead Scoring",
+
+        description:
+            "Machine learning-based customer conversion " +
+            "prediction using Logistic Regression " +
+            "and Random Forest models.",
+
+        url:
+            "https://revenue-iq.streamlit.app/lead_Scoring"
+    }
+
+];
+
+function loadApp(index) {
+
+    const app = apps[index];
+
+    document.getElementById("appTitle")
+        .textContent = app.title;
+
+    document.getElementById("appDescription")
+        .textContent = app.description;
+
+    document.getElementById("appFrame")
+        .src = app.url + "?embed=true";
+
+    document.getElementById("appFrame")
+        .title = app.title;
+
+    document.getElementById("launchLink")
+        .href = app.url;
+
+    document.querySelectorAll(".tabs button")
+        .forEach((button, i) => {
+
+            button.classList.toggle(
+                "active", i === index
+            );
+
+        });
+
+}
+
+loadApp(0);
+
+</script>
+
+</body>
+</html>
