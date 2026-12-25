@@ -1,105 +1,403 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hemant Dwivedy | AI Portfolio</title>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Hemant Dwivedy | AI & Analytics Portfolio</title>
+
     <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             background: #f4f6f9;
             color: #243247;
+            line-height: 1.7;
         }
-        header {
+
+        nav {
             background: #10233f;
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
             color: white;
-            padding: 60px 20px;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .brand {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        header {
+            background: linear-gradient(
+                135deg, #10233f, #1e406b
+            );
+            color: white;
+            padding: 75px 25px;
             text-align: center;
         }
-        section {
-            max-width: 1000px;
-            margin: auto;
-            padding: 30px;
+
+        header h1 {
+            font-size: 42px;
+            margin: 0;
         }
+
+        header h2 {
+            color: #a8cdfa;
+            margin: 8px 0;
+        }
+
+        section {
+            max-width: 1200px;
+            margin: auto;
+            padding: 35px 25px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 12px 22px;
+            margin: 8px 5px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #1d4ed8;
+        }
+
+        .outline {
+            background: transparent;
+            border: 1px solid currentColor;
+            color: inherit;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
         .project {
             background: white;
             padding: 25px;
-            margin: 15px 0;
-            border-radius: 10px;
-            border-left: 5px solid #2563eb;
+            border-radius: 12px;
+            border-top: 4px solid #2563eb;
+            box-shadow: 0 4px 15px #00000009;
         }
+
+        .project h3 {
+            margin-top: 12px;
+        }
+
+        .status {
+            background: #dcfce7;
+            color: #166534;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .planned {
+            background: #e2e8f0;
+            color: #475569;
+        }
+
+        .skill {
+            display: inline-block;
+            background: #e5edf8;
+            padding: 7px 13px;
+            border-radius: 6px;
+            margin: 4px;
+            font-size: 14px;
+        }
+
         footer {
             background: #10233f;
             color: white;
             text-align: center;
-            padding: 20px;
+            padding: 25px;
         }
+
     </style>
+
 </head>
+
 <body>
 
+<nav>
+
+    <a class="brand" href="index.html">
+        HD | AI Portfolio
+    </a>
+
+    <div>
+        <a href="index.html">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Capabilities</a>
+        <a href="projects.html">AI Applications</a>
+    </div>
+
+</nav>
+
 <header>
+
     <h1>Hemant Dwivedy</h1>
+
     <h2>AI & Analytics Leader</h2>
+
     <p>MBA | PMP | PSM</p>
-    <p>AI Strategy | Business Transformation | Data Analytics</p>
+
+    <p>
+        AI Strategy | Predictive Analytics |
+        Business Transformation
+    </p>
+
+    <a class="button" href="projects.html">
+        Explore Live AI Applications
+    </a>
+
+    <a class="button outline"
+       href="https://github.com/HDwivedy"
+       target="_blank"
+       rel="noopener noreferrer">
+        GitHub Profile
+    </a>
+
 </header>
 
-<section>
+<section id="about">
+
     <h2>About Me</h2>
-    <p>Analytics leader focused on leveraging artificial
-    intelligence, machine learning and data-driven strategies
-    to solve complex business challenges.</p>
+
+    <p>
+        Analytics leader focused on leveraging
+        artificial intelligence, machine learning
+        and data-driven strategies to solve
+        complex business challenges.
+    </p>
+
+    <p>
+        My portfolio demonstrates the integration
+        of business strategy, predictive analytics,
+        data engineering and AI-powered decision
+        intelligence through practical business
+        applications.
+    </p>
+
+</section>
+
+<section id="projects">
+
+    <h2>Featured AI Project</h2>
+
+    <h3>RevenueIQ</h3>
+
+    <p>
+        An AI-powered sales and revenue
+        intelligence platform integrating
+        executive dashboards, predictive machine
+        learning and business performance analytics.
+    </p>
+
+    <div class="project-grid">
+
+        <div class="project">
+
+            <span class="status">LIVE APPLICATION</span>
+
+            <h3>Executive Sales Dashboard</h3>
+
+            <p>
+                Interactive business intelligence
+                for sales conversion, revenue
+                performance, acquisition efficiency,
+                sales advisors and payment risk.
+            </p>
+
+            <span class="skill">Python</span>
+            <span class="skill">Pandas</span>
+            <span class="skill">Plotly</span>
+            <span class="skill">Streamlit</span>
+
+            <p>
+
+                <a class="button"
+                   href="https://revenue-iq.streamlit.app/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Launch Dashboard
+                </a>
+
+            </p>
+
+        </div>
+
+        <div class="project">
+
+            <span class="status">LIVE AI MODEL</span>
+
+            <h3>AI Predictive Lead Scoring</h3>
+
+            <p>
+                Machine learning-based customer
+                conversion prediction using
+                Logistic Regression and Random
+                Forest classification models.
+            </p>
+
+            <span class="skill">Machine Learning</span>
+            <span class="skill">Scikit-learn</span>
+            <span class="skill">Python</span>
+
+            <p>
+
+                <a class="button"
+                   href="https://revenue-iq.streamlit.app/lead_Scoring"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Launch AI Model
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <p style="text-align:center; margin-top:25px;">
+
+        <a class="button" href="projects.html">
+            Open Integrated AI Workspace
+        </a>
+
+        <a class="button outline"
+           href="https://github.com/HDwivedy/revenue-iq"
+           target="_blank"
+           rel="noopener noreferrer">
+            View Source Code
+        </a>
+
+    </p>
+
+    <p>
+        <small>
+            Portfolio demonstrations use
+            synthetic business data.
+        </small>
+    </p>
+
+</section>
+
+<section id="skills">
 
     <h2>Core Capabilities</h2>
-    <p>AI Strategy, Python, SQL, Power BI, Machine Learning,
-    Generative AI, Data Engineering and AI Governance.</p>
 
-    <h2>AI Portfolio - Planned Projects</h2>
+    <span class="skill">AI Strategy</span>
+    <span class="skill">Machine Learning</span>
+    <span class="skill">Predictive Analytics</span>
+    <span class="skill">Python</span>
+    <span class="skill">SQL</span>
+    <span class="skill">Power BI</span>
+    <span class="skill">Tableau</span>
+    <span class="skill">Generative AI</span>
+    <span class="skill">Data Engineering</span>
+    <span class="skill">AI Governance</span>
+    <span class="skill">Business Transformation</span>
 
-    <div class="project">
-        <h3>AI Lead Scoring</h3>
-        <p>Predictive analytics for sales conversion optimization.</p>
+</section>
+
+<section>
+
+    <h2>AI Development Roadmap</h2>
+
+    <div class="project-grid">
+
+        <div class="project">
+
+            <span class="status planned">PLANNED</span>
+
+            <h3>AI Payment Failure Prediction</h3>
+
+            <p>
+                Machine learning for payment
+                risk and revenue optimization.
+            </p>
+
+        </div>
+
+        <div class="project">
+
+            <span class="status planned">PLANNED</span>
+
+            <h3>AI Revenue Forecasting</h3>
+
+            <p>
+                Predict future sales and collected
+                revenue using time-series analytics.
+            </p>
+
+        </div>
+
+        <div class="project">
+
+            <span class="status planned">PLANNED</span>
+
+            <h3>Generative AI Business Analyst</h3>
+
+            <p>
+                Natural language analytics and
+                automated executive insights.
+            </p>
+
+        </div>
+
+        <div class="project">
+
+            <span class="status planned">PLANNED</span>
+
+            <h3>Enterprise AI Strategy</h3>
+
+            <p>
+                AI adoption, governance,
+                business transformation and
+                implementation roadmaps.
+            </p>
+
+        </div>
+
     </div>
 
-    <div class="project">
-        <h3>Payment Failure Prediction</h3>
-        <p>Machine learning for payment risk management.</p>
-    </div>
-
-    <div class="project">
-        <h3>AI Business Analyst Agent</h3>
-        <p>Generative AI for automated business insights.</p>
-    </div>
-
-    <div class="project">
-        <h3>Enterprise AI Strategy</h3>
-        <p>AI adoption, governance and transformation roadmap.</p>
-    </div>
 </section>
 
 <footer>
-    Hemant Dwivedy | Toronto, Canada
+
+    <p>Hemant Dwivedy | MBA | PMP | PSM</p>
+
+    <p>Toronto, Canada | AI & Analytics Portfolio</p>
+
 </footer>
-<section style="text-align:center; padding:40px;">
 
-    <h2>My AI Applications</h2>
-
-    <p>Explore my AI-powered sales and revenue
-       intelligence applications.</p>
-
-    <a href="projects.html"
-       style="background:#245b9e;
-              color:white;
-              padding:15px 25px;
-              border-radius:8px;
-              text-decoration:none;">
-        Explore AI Portfolio
-    </a>
-
-</section>
 </body>
 </html>
-
